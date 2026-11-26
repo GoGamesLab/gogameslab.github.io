@@ -3,3 +3,7 @@ locale = 'en-us'
 title = 'Go Games Lab'
 theme = 'hextra'
 sectionPagesMenu = 'main'
+
+[module]
+  [[module.imports]]
+    path = "hextra"
